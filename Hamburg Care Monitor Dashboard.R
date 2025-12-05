@@ -3,7 +3,7 @@
 # TEAM: Maria Dischke, Carolin Haas, Alexander Himmer, Lennart Gizik und Daniel Struck 
 # BESCHREIBUNG: Dashboard zur Analyse der Pflegeversorgung in Hamburg (Ist-Stand 2022)
 # ==============================================================================
-
+# Nachdem die unten stehenden Packages in RStudio installiert wurden, müssen sie nun geladen werden:
 library(shiny)
 library(leaflet)
 library(readxl)
